@@ -4,6 +4,8 @@
 
 I build mobile apps and figure out *why* they should exist. 4+ years on **Microsoft Teams (iOS/Android)**, and I write product teardowns on the side.
 
+[LinkedIn](https://linkedin.com/in/ishita-bansal-8a508b158) · [Email](mailto:bansalishita1237@gmail.com)
+
 
 ---
 
